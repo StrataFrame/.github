@@ -142,8 +142,7 @@ Our projects involve various technologies and development tools, including:
 
 <div align="center">
 
-<img src="../../assets/StrataFrame_monochrome.png" alt="StrataFrame" width="90">
-
+<img src="../assets/StrataFrame_color_logo.png" alt="StrataFrame Logo" width="360">
 **STRATAFRAME**
 
 *Engineering ideas into experiences.*
