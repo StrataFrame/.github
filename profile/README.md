@@ -1,152 +1,183 @@
 
-
 <div align="center">
 
+<img src="../../assets/StrataFrame_color_logo.png" alt="StrataFrame Logo" width="360">
 
+### Independent Development Studio
 
-\# STRATAFRAME
+**Engineering ideas into experiences.**
 
-
-
-\### Independent Development Studio
-
-
-
-\*Engineering ideas into experiences.\*
-
-
+[Website](https://strataframe.github.io/strataframe_website/) · [GitHub](https://github.com/StrataFrame)
 
 </div>
 
+---
 
+# About StrataFrame
 
-\---
+## 🇬🇧 English
 
+**StrataFrame** is an independent development studio focused on game development, software engineering and creative technology.
 
+Our work combines technical experimentation, software development and interactive experiences. We aim to create original projects, develop useful tools and explore new possibilities through engineering and innovation.
 
-\## 🇬🇧 About Us
+We believe in building things, experimenting with ideas and continuously improving our technical skills.
 
+### Our Areas of Focus
 
+- **Game Development** — Designing and developing interactive experiences.
+- **Engine Development** — Exploring game engine architecture, rendering systems and physics.
+- **Software Engineering** — Developing tools, utilities and software solutions.
+- **User Interface Development** — Creating modern, intuitive and customizable interfaces.
+- **Research & Development** — Experimenting with technologies, systems and new ideas.
 
-\*\*StrataFrame\*\* is an independent development studio focused on game development, software engineering and creative technology.
+### Projects
 
+<details>
+<summary><strong>Portal: Not a Lie</strong></summary>
 
+An independent project built for Portal 2: Community Edition, exploring new gameplay experiences and technical possibilities within the Source engine ecosystem.
 
-Our work explores the intersection of technical innovation, interactive experiences and software development.
+</details>
 
+<details>
+<summary><strong>StrataEngine</strong></summary>
 
+An engine development and research project focused on modernizing Source-based technologies and exploring rendering, physics and software architecture.
 
-We aim to build original projects, develop useful tools and explore new possibilities through experimentation and engineering.
+</details>
 
+<details>
+<summary><strong>PanoramaUI</strong></summary>
 
+User interface development and customization, including modern design systems and Material 3 Expressive-inspired interfaces.
 
-\### Our Focus
+</details>
 
+<details>
+<summary><strong>StrataFrame Tools</strong></summary>
 
+A collection of development utilities and software projects designed to improve workflows and simplify technical tasks.
 
-\- \*\*Game Development\*\* — Creating original interactive experiences.
+</details>
 
-\- \*\*Engine Development\*\* — Exploring engine technologies and technical systems.
+### Development Philosophy
 
-\- \*\*Software Engineering\*\* — Building tools and development utilities.
+Our approach is based on several principles:
 
-\- \*\*User Interfaces\*\* — Designing modern and intuitive interfaces.
+- Technical curiosity and continuous learning.
+- Modular and maintainable software architecture.
+- Experimentation and prototyping.
+- Attention to user experience and design.
+- Responsible use of open-source technologies.
+- Respect for software licenses and intellectual property.
 
-\- \*\*Research \& Development\*\* — Experimenting with new technologies and ideas.
+---
 
+# À propos de StrataFrame
 
+## 🇫🇷 Français
 
-\### Projects
+**StrataFrame** est un studio de développement indépendant spécialisé dans le développement de jeux vidéo, l'ingénierie logicielle et les technologies créatives.
 
+Notre travail associe expérimentation technique, développement logiciel et expériences interactives. Nous cherchons à créer des projets originaux, développer des outils utiles et explorer de nouvelles possibilités grâce à l'ingénierie et à l'innovation.
 
+Nous croyons en la création, l'expérimentation et l'amélioration continue de nos compétences techniques.
 
-\- \*\*Portal: Not a Lie\*\* — An independent Portal 2: Community Edition project.
+### Nos domaines d'activité
 
-\- \*\*PanoramaUI\*\* — User interface development and customization.
+- **Développement de jeux** — Conception et développement d'expériences interactives.
+- **Développement de moteurs** — Exploration de l'architecture des moteurs, du rendu graphique et de la physique.
+- **Ingénierie logicielle** — Développement d'outils, d'utilitaires et de solutions logicielles.
+- **Développement d'interfaces** — Création d'interfaces modernes, intuitives et personnalisables.
+- **Recherche et développement** — Expérimentation de technologies, de systèmes et de nouvelles idées.
 
-\- \*\*StrataEngine\*\* — Engine development and technical experimentation.
+### Projets
 
-\- \*\*StrataFrame Tools\*\* — Development utilities and software projects.
+<details>
+<summary><strong>Portal: Not a Lie</strong></summary>
 
+Un projet indépendant développé pour Portal 2: Community Edition, explorant de nouvelles expériences de jeu et les possibilités techniques de l'écosystème Source.
 
+</details>
 
-\---
+<details>
+<summary><strong>StrataEngine</strong></summary>
 
+Un projet de développement et de recherche autour des moteurs de jeu, visant à moderniser les technologies basées sur Source et à explorer le rendu, la physique et l'architecture logicielle.
 
+</details>
 
-\## 🇫🇷 À propos
+<details>
+<summary><strong>PanoramaUI</strong></summary>
 
+Développement et personnalisation d'interfaces utilisateur, notamment autour de systèmes de design modernes et d'interfaces inspirées de Material 3 Expressive.
 
+</details>
 
-\*\*StrataFrame\*\* est un studio de développement indépendant spécialisé dans la création de jeux vidéo, l'ingénierie logicielle et les technologies créatives.
+<details>
+<summary><strong>StrataFrame Tools</strong></summary>
 
+Un ensemble d'utilitaires de développement et de projets logiciels destinés à améliorer les flux de travail et simplifier certaines tâches techniques.
 
+</details>
 
-Notre travail explore les liens entre innovation technique, expériences interactives et développement logiciel.
+### Notre philosophie de développement
 
+Notre approche repose sur plusieurs principes :
 
+- Curiosité technique et apprentissage continu.
+- Architecture logicielle modulaire et maintenable.
+- Expérimentation et prototypage.
+- Attention portée à l'expérience utilisateur et au design.
+- Utilisation responsable des technologies open source.
+- Respect des licences logicielles et de la propriété intellectuelle.
 
-Nous cherchons à concevoir des projets originaux, développer des outils utiles et explorer de nouvelles possibilités grâce à l'expérimentation et à l'ingénierie.
+---
 
+# Technologies & Tools
 
+Our projects may involve technologies and tools such as:
 
-\### Nos domaines
+- C++
+- Python
+- Lua
+- TypeScript
+- JavaScript
+- HTML / CSS / SCSS
+- CMake
+- Git
+- Source Engine technologies
+- Linux and Windows
 
+*Technologies vary depending on the project.*
 
+---
 
-\- \*\*Développement de jeux\*\* — Création d'expériences interactives originales.
-
-\- \*\*Développement de moteurs\*\* — Exploration des technologies de moteurs et des systèmes techniques.
-
-\- \*\*Ingénierie logicielle\*\* — Création d'outils et d'utilitaires de développement.
-
-\- \*\*Interfaces utilisateur\*\* — Conception d'interfaces modernes et intuitives.
-
-\- \*\*Recherche et développement\*\* — Expérimentation de nouvelles technologies et idées.
-
-
-
-\### Nos projets
-
-
-
-\- \*\*Portal: Not a Lie\*\* — Un projet indépendant pour Portal 2: Community Edition.
-
-\- \*\*PanoramaUI\*\* — Développement et personnalisation d'interfaces utilisateur.
-
-\- \*\*StrataEngine\*\* — Développement de moteur et expérimentation technique.
-
-\- \*\*StrataFrame Tools\*\* — Outils de développement et projets logiciels.
-
-
-
-\---
-
-
-
-\## Links
-
-
-
-\- Website: https://strataframe.github.io/strataframe\_website/
-
-\- GitHub: https://github.com/StrataFrame
-
-
-
-\---
-
-
+# Links & Contact
 
 <div align="center">
 
+**Explore our work and projects.**
 
+[Official Website](https://strataframe.github.io/strataframe_website/)
 
-\*\*StrataFrame — Engineering ideas into experiences.\*\*
+[GitHub Organization](https://github.com/StrataFrame)
 
+For project-related inquiries and collaboration opportunities:
 
+**contact@strataframe.org**
 
 </div>
 
+---
 
+<div align="center">
 
+<img src="../../assets/StrataFrame_monochrome.png" alt="StrataFrame" width="90">
+
+**STRATAFRAME**
+
+*Engineering ideas into experiences.*
+
+</div>
