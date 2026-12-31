@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="../../assets/StrataFrame_color_logo.png" alt="StrataFrame Logo" width="360">
+<img src="../assets/StrataFrame_color_logo.png" alt="StrataFrame Logo" width="360">
 
 ### Independent Development Studio
 
