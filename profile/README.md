@@ -19,54 +19,40 @@
 
 **StrataFrame** is an independent development studio focused on game development, software engineering and creative technology.
 
-Our work combines technical experimentation, software development and interactive experiences. We aim to create original projects, develop useful tools and explore new possibilities through engineering and innovation.
+Our work combines technical experimentation, software development and interactive experiences. We aim to create original projects, explore new technologies and develop solutions through engineering and creativity.
 
 We believe in building things, experimenting with ideas and continuously improving our technical skills.
 
 ### Our Areas of Focus
 
 - **Game Development** — Designing and developing interactive experiences.
-- **Engine Development** — Exploring game engine architecture, rendering systems and physics.
-- **Software Engineering** — Developing tools, utilities and software solutions.
+- **Software Engineering** — Developing software projects and technical solutions.
 - **User Interface Development** — Creating modern, intuitive and customizable interfaces.
-- **Research & Development** — Experimenting with technologies, systems and new ideas.
+- **Technical Research** — Exploring technologies, systems and new development possibilities.
+- **Digital Design** — Working on visual identity, user experience and interface design.
 
-### Projects
+### Our Projects
 
-<details>
-<summary><strong>Portal: Not a Lie</strong></summary>
+#### Portal: Not a Lie
 
-An independent project built for Portal 2: Community Edition, exploring new gameplay experiences and technical possibilities within the Source engine ecosystem.
+An independent project developed for Portal 2: Community Edition.
 
-</details>
+Portal: Not a Lie explores new gameplay experiences within the Portal universe, with original environments, gameplay ideas and technical development.
 
-<details>
-<summary><strong>StrataEngine</strong></summary>
+#### PanoramaUI — Portal: Not a Lie
 
-An engine development and research project focused on modernizing Source-based technologies and exploring rendering, physics and software architecture.
+A customized user interface project for Portal: Not a Lie, featuring a modern design inspired by Material 3 Expressive.
 
-</details>
+#### StrataFrame Website
 
-<details>
-<summary><strong>PanoramaUI</strong></summary>
-
-User interface development and customization, including modern design systems and Material 3 Expressive-inspired interfaces.
-
-</details>
-
-<details>
-<summary><strong>StrataFrame Tools</strong></summary>
-
-A collection of development utilities and software projects designed to improve workflows and simplify technical tasks.
-
-</details>
+The official website of StrataFrame, presenting the studio, its identity and its projects.
 
 ### Development Philosophy
 
 Our approach is based on several principles:
 
 - Technical curiosity and continuous learning.
-- Modular and maintainable software architecture.
+- Modular and maintainable development.
 - Experimentation and prototyping.
 - Attention to user experience and design.
 - Responsible use of open-source technologies.
@@ -80,54 +66,40 @@ Our approach is based on several principles:
 
 **StrataFrame** est un studio de développement indépendant spécialisé dans le développement de jeux vidéo, l'ingénierie logicielle et les technologies créatives.
 
-Notre travail associe expérimentation technique, développement logiciel et expériences interactives. Nous cherchons à créer des projets originaux, développer des outils utiles et explorer de nouvelles possibilités grâce à l'ingénierie et à l'innovation.
+Notre travail associe expérimentation technique, développement logiciel et expériences interactives. Nous cherchons à créer des projets originaux, explorer de nouvelles technologies et développer des solutions grâce à l'ingénierie et à la créativité.
 
 Nous croyons en la création, l'expérimentation et l'amélioration continue de nos compétences techniques.
 
 ### Nos domaines d'activité
 
 - **Développement de jeux** — Conception et développement d'expériences interactives.
-- **Développement de moteurs** — Exploration de l'architecture des moteurs, du rendu graphique et de la physique.
-- **Ingénierie logicielle** — Développement d'outils, d'utilitaires et de solutions logicielles.
+- **Ingénierie logicielle** — Développement de projets logiciels et de solutions techniques.
 - **Développement d'interfaces** — Création d'interfaces modernes, intuitives et personnalisables.
-- **Recherche et développement** — Expérimentation de technologies, de systèmes et de nouvelles idées.
+- **Recherche technique** — Exploration de technologies, de systèmes et de nouvelles possibilités de développement.
+- **Design numérique** — Travail sur l'identité visuelle, l'expérience utilisateur et la conception d'interfaces.
 
-### Projets
+### Nos projets
 
-<details>
-<summary><strong>Portal: Not a Lie</strong></summary>
+#### Portal: Not a Lie
 
-Un projet indépendant développé pour Portal 2: Community Edition, explorant de nouvelles expériences de jeu et les possibilités techniques de l'écosystème Source.
+Un projet indépendant développé pour Portal 2: Community Edition.
 
-</details>
+Portal: Not a Lie explore de nouvelles expériences de jeu dans l'univers de Portal, avec des environnements originaux, des idées de gameplay et un développement technique spécifique.
 
-<details>
-<summary><strong>StrataEngine</strong></summary>
+#### PanoramaUI — Portal: Not a Lie
 
-Un projet de développement et de recherche autour des moteurs de jeu, visant à moderniser les technologies basées sur Source et à explorer le rendu, la physique et l'architecture logicielle.
+Un projet de personnalisation de l'interface utilisateur de Portal: Not a Lie, avec un design moderne inspiré de Material 3 Expressive.
 
-</details>
+#### Site web StrataFrame
 
-<details>
-<summary><strong>PanoramaUI</strong></summary>
-
-Développement et personnalisation d'interfaces utilisateur, notamment autour de systèmes de design modernes et d'interfaces inspirées de Material 3 Expressive.
-
-</details>
-
-<details>
-<summary><strong>StrataFrame Tools</strong></summary>
-
-Un ensemble d'utilitaires de développement et de projets logiciels destinés à améliorer les flux de travail et simplifier certaines tâches techniques.
-
-</details>
+Le site officiel de StrataFrame, présentant le studio, son identité et ses projets.
 
 ### Notre philosophie de développement
 
 Notre approche repose sur plusieurs principes :
 
 - Curiosité technique et apprentissage continu.
-- Architecture logicielle modulaire et maintenable.
+- Développement modulaire et maintenable.
 - Expérimentation et prototypage.
 - Attention portée à l'expérience utilisateur et au design.
 - Utilisation responsable des technologies open source.
@@ -137,7 +109,7 @@ Notre approche repose sur plusieurs principes :
 
 # Technologies & Tools
 
-Our projects may involve technologies and tools such as:
+Our projects involve various technologies and development tools, including:
 
 - C++
 - Python
@@ -163,10 +135,6 @@ Our projects may involve technologies and tools such as:
 [Official Website](https://strataframe.github.io/strataframe_website/)
 
 [GitHub Organization](https://github.com/StrataFrame)
-
-For project-related inquiries and collaboration opportunities:
-
-**contact@strataframe.org**
 
 </div>
 
